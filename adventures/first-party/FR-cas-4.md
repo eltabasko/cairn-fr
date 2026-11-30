@@ -3,14 +3,7 @@
 <!-- NOTES
 Moss -> lichen bleu?
 -->
-
----
-title: "CAS-4: L'Aliénation du manoir Lockwood"
-parent: First Party
-layout: default
-grand_parent: Adventures
----
-<!--[WIP]-->
+[TWIP]
 
 # L'Aliénation du Manoir Lockwood
 
