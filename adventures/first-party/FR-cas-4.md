@@ -1,4 +1,4 @@
-[WIP]
+
 
 <!-- NOTES
 Moss -> lichen bleu?
@@ -10,7 +10,7 @@ parent: First Party
 layout: default
 grand_parent: Adventures
 ---
-
+<!--[WIP]-->
 
 # L'Aliénation du Manoir Lockwood
 
