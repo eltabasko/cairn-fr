@@ -4,6 +4,14 @@
 Moss -> lichen bleu?
 -->
 
+---
+title: "CAS-4: L'Aliénation du manoir Lockwood"
+parent: First Party
+layout: default
+grand_parent: Adventures
+---
+
+
 # L'Aliénation du Manoir Lockwood
 
 ![CAS-4 Cover](https://cairnrpg.com/adventures/first-party/img/cas-4/CAS-4_cover.webp)
